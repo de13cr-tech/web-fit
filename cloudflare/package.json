@@ -1,0 +1,12 @@
+{
+  "name": "rutina-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probar": "wrangler d1 migrations apply rutina --local && wrangler dev",
+    "publicar": "wrangler d1 migrations apply rutina --remote && wrangler deploy",
+    "codigo": "node codigo.mjs"
+  },
+  "dependencies": { "jose": "6.3.1" },
+  "devDependencies": { "wrangler": "4.177.0" }
+}

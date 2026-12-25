@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<title>Rutina</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123a50">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rutina">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+@font-face{font-family:Anybody;src:url(fuentes/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:"Instrument Sans";src:url(fuentes/instrument-sans.woff2) format("woff2");font-weight:400 700}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;padding:calc(env(safe-area-inset-top,0px) + 32px) 22px 32px;background:#123a50;color:#f2ede4;font:17px/1.45 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+main{width:100%;max-width:360px;position:relative}
+main::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#b44c26;left:50%;top:-40px;margin-left:-260px;z-index:-1;animation:nace .8s cubic-bezier(.2,1.5,.4,1)}
+@keyframes nace{from{transform:scale(0)}}
+h1{font:900 64px/.9 Anybody,sans-serif;font-stretch:84%;margin:0 0 24px}
+.boton,button{display:flex;align-items:center;justify-content:center;width:100%;min-height:64px;border:0;border-radius:99px;background:#f2ede4;color:#15191c;font:850 21px/1 Anybody,sans-serif;text-decoration:none;cursor:pointer}
+form{margin-top:36px}
+label{display:block;margin-bottom:10px;font-weight:600}
+input{width:100%;min-height:72px;border:0;border-radius:26px;background:#15191c;color:#f2ede4;font:900 34px/1 Anybody,sans-serif;font-stretch:80%;text-align:center;text-transform:uppercase;margin-bottom:12px}
+input::placeholder{color:#f2ede4;opacity:.3}
+button{background:none;color:#f2ede4;box-shadow:inset 0 0 0 3px #f2ede4}
+:focus-visible{outline:3px solid #f2ede4;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){main::before{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Tu rutina, en dos lados</h1>
+<a class="boton" href="/entrar">Entrar con mi correo</a>
+<form method="post" action="/vincular">
+<label for="codigo">O escribí un código de otro dispositivo</label>
+<input id="codigo" name="codigo" required maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-2345">
+<button>Vincular</button>
+</form>
+</main>
+</body>
+</html>

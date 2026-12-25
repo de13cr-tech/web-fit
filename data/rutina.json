@@ -1,0 +1,506 @@
+{
+  "programa": {
+    "nombre": "Bloque 2 — Hipertrofia en casa con mancuernas",
+    "objetivo": "Ganar masa muscular.",
+    "diasPorSemana": 3,
+    "ordenSemanal": [
+      "A",
+      "B",
+      "C"
+    ],
+    "duracionMin": "45-50",
+    "rpeGeneral": "7-8",
+    "rpePequenos": "8-9",
+    "techoMancuernaKg": 12,
+    "techoUnaMancuernaKg": 20.1,
+    "descansoSeg": 90,
+    "arranque": {
+      "semanas": 2,
+      "series": 2,
+      "duracionMin": "30-35",
+      "regla": "Si a las repeticiones mínimas te sobran más de 4, subí un escalón la próxima sesión."
+    },
+    "duracionBloqueRango": "8-12",
+    "descarga": {
+      "modo": "rendimiento",
+      "sesionesBajando": 2,
+      "regla": "Una semana con 2 series y un escalón menos si el rendimiento baja dos sesiones seguidas, o tras enfermedad o varios días de mal sueño."
+    },
+    "fechaInicio": null,
+    "nota": "techoMancuernaKg vale para los ejercicios con dos mancuernas. Los que tienen unaMancuerna=true pueden pasar de 12 kg juntando discos en una sola barra; techoUnaMancuernaKg es provisional hasta saber cuántos discos caben. discosPorLadoLb es la carga inicial. Los rangos llegan a 20 o 30 repeticiones porque cada escalón sube 2,3 kg; con 4 discos de 1,25 lb pueden volver a 15 y 25. Ver progresion-y-cambios.md.",
+    "equipo": {
+      "discosLb": [
+        {
+          "lb": 10,
+          "cantidad": 2
+        },
+        {
+          "lb": 5,
+          "cantidad": 4
+        },
+        {
+          "lb": 2.5,
+          "cantidad": 4
+        }
+      ],
+      "barraKg": null,
+      "barraKgSupuesta": 2.0,
+      "nota": "Los kg suman discos más una barra supuesta de 2 kg; corregir cuando se pese. Subir y bajar solo por estos escalones: no hay pasos de 1 kg.",
+      "escalonesDosMancuernas": [
+        {
+          "lbPorLado": 2.5,
+          "kg": 4.3,
+          "mancuerna1": [
+            2.5
+          ],
+          "mancuerna2": [
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 5,
+          "kg": 6.5,
+          "mancuerna1": [
+            5
+          ],
+          "mancuerna2": [
+            5
+          ]
+        },
+        {
+          "lbPorLado": 7.5,
+          "kg": 8.8,
+          "mancuerna1": [
+            5,
+            2.5
+          ],
+          "mancuerna2": [
+            5,
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 10,
+          "kg": 11.1,
+          "mancuerna1": [
+            10
+          ],
+          "mancuerna2": [
+            5,
+            5
+          ]
+        },
+        {
+          "lbPorLado": 12.5,
+          "kg": 13.3,
+          "mancuerna1": [
+            10,
+            2.5
+          ],
+          "mancuerna2": [
+            5,
+            5,
+            2.5
+          ]
+        }
+      ],
+      "escalonesUnaMancuerna": [
+        {
+          "lbPorLado": 2.5,
+          "kg": 4.3,
+          "discos": [
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 5,
+          "kg": 6.5,
+          "discos": [
+            5
+          ]
+        },
+        {
+          "lbPorLado": 7.5,
+          "kg": 8.8,
+          "discos": [
+            5,
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 10,
+          "kg": 11.1,
+          "discos": [
+            10
+          ]
+        },
+        {
+          "lbPorLado": 12.5,
+          "kg": 13.3,
+          "discos": [
+            10,
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 15,
+          "kg": 15.6,
+          "discos": [
+            10,
+            5
+          ]
+        },
+        {
+          "lbPorLado": 17.5,
+          "kg": 17.9,
+          "discos": [
+            10,
+            5,
+            2.5
+          ]
+        },
+        {
+          "lbPorLado": 20,
+          "kg": 20.1,
+          "discos": [
+            10,
+            5,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "dias": [
+    {
+      "id": "A",
+      "nombre": "Día A — piernas · espalda · pecho · hombro",
+      "superseries": [
+        {
+          "grupo": "A",
+          "ejercicios": [
+            {
+              "exerciseId": "sentadilla-goblet",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 8.8,
+              "cargaKgMax": 11.1,
+              "rpe": "7-8",
+              "tempo": "3-0-1",
+              "porLado": false,
+              "cargaNota": "1 mancuerna al pecho",
+              "unaMancuerna": true,
+              "discosPorLadoLb": 7.5
+            },
+            {
+              "exerciseId": "remo-una-mano",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 8.8,
+              "cargaKgMax": 11.1,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": true,
+              "cargaNota": "",
+              "unaMancuerna": true,
+              "discosPorLadoLb": 7.5
+            }
+          ]
+        },
+        {
+          "grupo": "B",
+          "ejercicios": [
+            {
+              "exerciseId": "peso-muerto-rumano",
+              "series": 3,
+              "repMin": 10,
+              "repMax": 20,
+              "cargaKgMin": 8.8,
+              "cargaKgMax": 11.1,
+              "rpe": "7-8",
+              "tempo": "3-0-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 7.5
+            },
+            {
+              "exerciseId": "flexiones-manos-elevadas",
+              "series": 3,
+              "repMin": 6,
+              "repMax": 20,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": ""
+            }
+          ]
+        },
+        {
+          "grupo": "C",
+          "ejercicios": [
+            {
+              "exerciseId": "elevacion-lateral",
+              "series": 3,
+              "repMin": 12,
+              "repMax": 30,
+              "cargaKgMin": 4.3,
+              "cargaKgMax": 6.5,
+              "rpe": "8-9",
+              "tempo": "2-0-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 2.5
+            },
+            {
+              "exerciseId": "aperturas-invertidas",
+              "series": 3,
+              "repMin": 12,
+              "repMax": 30,
+              "cargaKgMin": 4.3,
+              "cargaKgMax": 6.5,
+              "rpe": "8-9",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 2.5
+            }
+          ]
+        }
+      ],
+      "cierre": [
+        {
+          "exerciseId": "elevacion-talones-una-pierna",
+          "series": 3,
+          "repMin": 10,
+          "repMax": 20,
+          "cargaKgMin": 0,
+          "cargaKgMax": 8.8,
+          "rpe": "8-9",
+          "tempo": "2-1-2",
+          "porLado": true,
+          "cargaNota": "sin peso al inicio; después 1 mancuerna"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "nombre": "Día B — pierna a un lado · espalda · pecho · brazos",
+      "superseries": [
+        {
+          "grupo": "A",
+          "ejercicios": [
+            {
+              "exerciseId": "sentadilla-bulgara",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 15,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": true,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            },
+            {
+              "exerciseId": "remo-inclinado-2-mancuernas",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            }
+          ]
+        },
+        {
+          "grupo": "B",
+          "ejercicios": [
+            {
+              "exerciseId": "press-militar-pie",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "2-0-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            },
+            {
+              "exerciseId": "curl-biceps",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "8-9",
+              "tempo": "2-0-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            }
+          ]
+        },
+        {
+          "grupo": "C",
+          "ejercicios": [
+            {
+              "exerciseId": "press-piso",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 8.8,
+              "cargaKgMax": 11.1,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 7.5
+            },
+            {
+              "exerciseId": "plancha-lateral",
+              "series": 2,
+              "tiempoSeg": "20-40",
+              "porLado": true,
+              "cargaNota": ""
+            }
+          ]
+        }
+      ],
+      "cierre": [
+        {
+          "exerciseId": "extension-triceps-sobre-cabeza",
+          "series": 3,
+          "repMin": 10,
+          "repMax": 20,
+          "cargaKgMin": 8.8,
+          "cargaKgMax": 11.1,
+          "rpe": "8-9",
+          "tempo": "2-1-1",
+          "porLado": false,
+          "cargaNota": "1 mancuerna a dos manos",
+          "discosPorLadoLb": 7.5
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "nombre": "Día C — pierna a un lado · espalda · pecho · hombro",
+      "superseries": [
+        {
+          "grupo": "A",
+          "ejercicios": [
+            {
+              "exerciseId": "zancada-inversa",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 15,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "2-0-1",
+              "porLado": true,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            },
+            {
+              "exerciseId": "remo-inclinado-2-mancuernas",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            }
+          ]
+        },
+        {
+          "grupo": "B",
+          "ejercicios": [
+            {
+              "exerciseId": "peso-muerto-rumano-una-pierna",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 15,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "7-8",
+              "tempo": "3-0-1",
+              "porLado": true,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            },
+            {
+              "exerciseId": "flexiones-manos-elevadas",
+              "series": 3,
+              "repMin": 6,
+              "repMax": 20,
+              "rpe": "7-8",
+              "tempo": "2-1-1",
+              "porLado": false,
+              "cargaNota": ""
+            }
+          ]
+        },
+        {
+          "grupo": "C",
+          "ejercicios": [
+            {
+              "exerciseId": "curl-martillo",
+              "series": 3,
+              "repMin": 8,
+              "repMax": 20,
+              "cargaKgMin": 6.5,
+              "cargaKgMax": 8.8,
+              "rpe": "8-9",
+              "tempo": "2-0-1",
+              "porLado": false,
+              "cargaNota": "",
+              "discosPorLadoLb": 5
+            },
+            {
+              "exerciseId": "elevacion-talones-una-pierna",
+              "series": 3,
+              "repMin": 10,
+              "repMax": 20,
+              "cargaKgMin": 0,
+              "cargaKgMax": 8.8,
+              "rpe": "8-9",
+              "tempo": "2-1-2",
+              "porLado": true,
+              "cargaNota": "sin peso al inicio; después 1 mancuerna"
+            }
+          ]
+        }
+      ],
+      "cierre": [
+        {
+          "exerciseId": "elevacion-lateral",
+          "series": 3,
+          "repMin": 12,
+          "repMax": 30,
+          "cargaKgMin": 4.3,
+          "cargaKgMax": 6.5,
+          "rpe": "8-9",
+          "tempo": "2-0-1",
+          "porLado": false,
+          "cargaNota": "",
+          "discosPorLadoLb": 2.5
+        }
+      ]
+    }
+  ]
+}

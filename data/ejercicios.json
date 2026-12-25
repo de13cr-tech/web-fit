@@ -1,0 +1,534 @@
+{
+  "ejercicios": [
+    {
+      "id": "sentadilla-goblet",
+      "nombre": "Sentadilla goblet",
+      "grupos": [
+        "Cuádriceps",
+        "Glúteo"
+      ],
+      "patron": "Rodilla-dominante",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "Sostené una mancuerna vertical contra el pecho, codos abajo.",
+        "Pies al ancho de hombros, puntas ligeramente hacia afuera.",
+        "Bajá empujando la cadera atrás y las rodillas hacia afuera hasta que los muslos queden paralelos al piso.",
+        "Subí empujando con los talones y exhalando."
+      ],
+      "errores": [
+        "Levantar los talones al bajar.",
+        "Redondear la espalda baja."
+      ],
+      "seguridad": "Exhalá al subir, no aguantés la respiración. Si pasás de 12 kg juntando discos, revisá antes de cada serie que la rosca quede bien cerrada.",
+      "imagen": "img/sentadilla-goblet.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "remo-una-mano",
+      "nombre": "Remo a una mano con apoyo",
+      "grupos": [
+        "Espalda (dorsal)",
+        "Bíceps"
+      ],
+      "patron": "Tracción horizontal",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "Apoyá una mano y una rodilla en una silla; espalda plana, casi paralela al piso.",
+        "Con la otra mano dejá colgar la mancuerna.",
+        "Llevá el codo hacia la cadera apretando la escápula.",
+        "Bajá con control completo."
+      ],
+      "errores": [
+        "Rotar el tronco para ayudarte.",
+        "Encoger el hombro hacia la oreja."
+      ],
+      "seguridad": "Mantené la espalda neutra. Si pasás de 12 kg juntando discos, revisá antes de cada serie que la rosca quede bien cerrada.",
+      "imagen": "img/remo-una-mano.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "press-piso",
+      "nombre": "Press de piso con mancuernas",
+      "grupos": [
+        "Pecho",
+        "Tríceps",
+        "Hombro"
+      ],
+      "patron": "Empuje horizontal",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "Acostado boca arriba, rodillas flexionadas y pies planos.",
+        "Mancuernas arriba del pecho, codos a unos 45° del cuerpo.",
+        "Bajá hasta que los tríceps toquen el piso (pausa breve).",
+        "Empujá hacia arriba exhalando."
+      ],
+      "errores": [
+        "Abrir los codos a 90° (estrés de hombro).",
+        "Rebotar los brazos en el piso."
+      ],
+      "seguridad": "Para acostarte y para levantarte, llevá las mancuernas pegadas al pecho.",
+      "imagen": "img/press-piso.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "flexiones-manos-elevadas",
+      "nombre": "Flexiones con manos elevadas",
+      "grupos": [
+        "Pecho",
+        "Tríceps",
+        "Hombro"
+      ],
+      "patron": "Empuje horizontal",
+      "equipo": "Peso corporal",
+      "tecnica": [
+        "Apoyá las manos en el borde de una mesa o cama firme, un poco más abiertas que los hombros.",
+        "Llevá los pies atrás hasta que el cuerpo quede en línea recta.",
+        "Bajá el pecho hacia el borde con los codos a unos 45° del cuerpo y hacé una pausa breve abajo.",
+        "Empujá hasta estirar los brazos, exhalando."
+      ],
+      "errores": [
+        "Dejar caer la cadera o subirla.",
+        "Abrir los codos a 90°.",
+        "Usar un apoyo que se mueve o resbala."
+      ],
+      "seguridad": "El pecho queda más alto que la cadera. Probá el apoyo antes de cargar el cuerpo. Cuando llegués a 20 repeticiones en todas las series, usá un apoyo más bajo, hasta llegar al piso.",
+      "imagen": "img/flexiones-manos-elevadas.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "peso-muerto-rumano",
+      "nombre": "Peso muerto rumano",
+      "grupos": [
+        "Isquiotibiales",
+        "Glúteo"
+      ],
+      "patron": "Cadera-dominante",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, mancuernas al frente de los muslos.",
+        "Con las rodillas casi rectas (leve flexión), llevá la cadera hacia atrás bajando las mancuernas pegadas a las piernas.",
+        "Sentí el estiramiento detrás del muslo.",
+        "Volvé apretando los glúteos."
+      ],
+      "errores": [
+        "Doblar mucho las rodillas (se vuelve sentadilla).",
+        "Redondear la espalda."
+      ],
+      "seguridad": "La cadera va atrás y la espalda queda neutra; no aguantés la respiración.",
+      "imagen": "img/peso-muerto-rumano.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "elevacion-lateral",
+      "nombre": "Elevación lateral",
+      "grupos": [
+        "Hombro (deltoide medio)"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, mancuernas a los lados, codos con leve flexión.",
+        "Subí los brazos a los lados hasta la altura de los hombros.",
+        "Bajá con control."
+      ],
+      "errores": [
+        "Usar impulso o balanceo.",
+        "Subir por encima del hombro con trampa."
+      ],
+      "seguridad": "Cargas livianas y movimiento estricto.",
+      "imagen": "img/elevacion-lateral.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "curl-biceps",
+      "nombre": "Curl de bíceps",
+      "grupos": [
+        "Bíceps"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, palmas hacia el frente.",
+        "Flexioná los codos subiendo las mancuernas sin mover los codos del costado.",
+        "Bajá con control completo."
+      ],
+      "errores": [
+        "Balancear el cuerpo.",
+        "No bajar del todo."
+      ],
+      "seguridad": "Codos pegados al cuerpo.",
+      "imagen": "img/curl-biceps.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "sentadilla-bulgara",
+      "nombre": "Sentadilla búlgara",
+      "grupos": [
+        "Cuádriceps",
+        "Glúteo"
+      ],
+      "patron": "Rodilla-dominante (unilateral)",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "Empeine de un pie sobre una silla detrás de vos; mancuernas a los lados.",
+        "Bajá flexionando la pierna de adelante hasta que el muslo quede paralelo al piso.",
+        "Subí empujando con el talón delantero."
+      ],
+      "errores": [
+        "Paso muy corto (la rodilla pasa la punta del pie).",
+        "Inclinar demasiado el tronco."
+      ],
+      "seguridad": "Empezá sin peso si el equilibrio falla; tené una pared cerca.",
+      "imagen": "img/sentadilla-bulgara.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "press-militar-pie",
+      "nombre": "Press militar de pie",
+      "grupos": [
+        "Hombro",
+        "Tríceps"
+      ],
+      "patron": "Empuje vertical",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, mancuernas a la altura de los hombros.",
+        "Empujá hacia arriba hasta extender los brazos, sin arquear la espalda.",
+        "Bajá con control a los hombros."
+      ],
+      "errores": [
+        "Arquear la zona lumbar.",
+        "Empujar el peso hacia adelante."
+      ],
+      "seguridad": "Apretá glúteos y abdomen para no arquear; exhalá al empujar.",
+      "imagen": "img/press-militar-pie.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "peso-muerto-rumano-una-pierna",
+      "nombre": "Peso muerto rumano a una pierna",
+      "grupos": [
+        "Isquiotibiales",
+        "Glúteo"
+      ],
+      "patron": "Cadera-dominante (unilateral)",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "Parado en una pierna, con leve flexión de rodilla.",
+        "Incliná el tronco hacia adelante mientras la pierna libre va hacia atrás, bajando las mancuernas.",
+        "Volvé apretando el glúteo."
+      ],
+      "errores": [
+        "Rotar la cadera hacia un lado.",
+        "Perder el equilibrio por ir muy rápido."
+      ],
+      "seguridad": "Control, no peso. Tené un apoyo cerca; excelente para isquios y equilibrio.",
+      "imagen": "img/peso-muerto-rumano-una-pierna.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "remo-inclinado-2-mancuernas",
+      "nombre": "Remo inclinado con 2 mancuernas",
+      "grupos": [
+        "Espalda (dorsal)",
+        "Bíceps"
+      ],
+      "patron": "Tracción horizontal",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, tronco inclinado a ~45°, espalda plana.",
+        "Dejá colgar las mancuernas y remá llevando los codos hacia atrás, apretando las escápulas.",
+        "Bajá con control."
+      ],
+      "errores": [
+        "Enderezar el tronco al tirar.",
+        "Encoger los hombros."
+      ],
+      "seguridad": "Espalda neutra; si molesta la zona lumbar, reducí el peso.",
+      "imagen": "img/remo-inclinado-2-mancuernas.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "extension-triceps-sobre-cabeza",
+      "nombre": "Extensión de tríceps sobre la cabeza",
+      "grupos": [
+        "Tríceps"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "De pie, sostené una mancuerna con ambas manos sobre la cabeza.",
+        "Bajá por detrás de la cabeza flexionando solo los codos.",
+        "Extendé hacia arriba."
+      ],
+      "errores": [
+        "Abrir los codos hacia afuera.",
+        "Mover los codos hacia adelante y atrás."
+      ],
+      "seguridad": "Codos quietos apuntando hacia arriba; cargá de forma progresiva por el hombro.",
+      "imagen": "img/extension-triceps-sobre-cabeza.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "elevacion-talones-pie",
+      "nombre": "Elevación de talones de pie",
+      "grupos": [
+        "Pantorrilla"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie (mejor con las puntas sobre un escalón), mancuernas a los lados.",
+        "Subí sobre las puntas lo más alto posible; pausá 1 s arriba.",
+        "Bajá lento estirando la pantorrilla."
+      ],
+      "errores": [
+        "Rango de movimiento corto.",
+        "Rebotar en el punto bajo."
+      ],
+      "seguridad": "Hacé la pausa arriba y apoyate en una pared si perdés el equilibrio.",
+      "imagen": "img/elevacion-talones-pie.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "zancada-inversa",
+      "nombre": "Zancada inversa (reverse lunge)",
+      "grupos": [
+        "Cuádriceps",
+        "Glúteo"
+      ],
+      "patron": "Rodilla-dominante (unilateral)",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, mancuernas a los lados.",
+        "Dá un paso atrás y bajá hasta que la rodilla trasera casi toque el piso.",
+        "Empujá con el talón delantero para volver."
+      ],
+      "errores": [
+        "Paso muy corto.",
+        "Inclinar demasiado el tronco al frente."
+      ],
+      "seguridad": "El paso atrás es más estable para la rodilla que la zancada al frente.",
+      "imagen": "img/zancada-inversa.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "press-piso-neutro",
+      "nombre": "Press de piso agarre neutro",
+      "grupos": [
+        "Pecho",
+        "Tríceps"
+      ],
+      "patron": "Empuje horizontal",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "Igual que el press de piso, pero con las palmas enfrentadas (agarre neutro).",
+        "Codos más cerca del cuerpo.",
+        "Bajá hasta tocar el piso y empujá hacia arriba."
+      ],
+      "errores": [
+        "Abrir los codos.",
+        "Rebotar en el piso."
+      ],
+      "seguridad": "El agarre neutro es más amable con el hombro.",
+      "imagen": "img/press-piso-neutro.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "puente-gluteo",
+      "nombre": "Puente de glúteo con mancuerna",
+      "grupos": [
+        "Glúteo",
+        "Isquiotibiales"
+      ],
+      "patron": "Cadera-dominante",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "Boca arriba, rodillas flexionadas, pies planos.",
+        "Mancuerna sobre la cadera, sostenida con las manos.",
+        "Subí la cadera apretando los glúteos hasta alinear tronco y muslo; pausá 1–2 s.",
+        "Bajá con control."
+      ],
+      "errores": [
+        "Hiperextender la zona lumbar arriba.",
+        "Empujar con la punta de los pies."
+      ],
+      "seguridad": "Mantené la cabeza apoyada y no arqueés la espalda baja.",
+      "imagen": "img/puente-gluteo.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "curl-martillo",
+      "nombre": "Curl martillo",
+      "grupos": [
+        "Bíceps",
+        "Braquial"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie, palmas enfrentadas (agarre neutro, como un martillo).",
+        "Flexioná los codos sin moverlos del costado.",
+        "Bajá con control."
+      ],
+      "errores": [
+        "Balanceo del cuerpo.",
+        "Rango parcial."
+      ],
+      "seguridad": "Trabaja el grosor del brazo; codos fijos.",
+      "imagen": "img/curl-martillo.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "aperturas-invertidas",
+      "nombre": "Aperturas invertidas (pájaros)",
+      "grupos": [
+        "Hombro (deltoide posterior)",
+        "Espalda alta"
+      ],
+      "patron": "Aislamiento",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "Tronco inclinado a ~45°, mancuernas colgando.",
+        "Con leve flexión de codo, abrí los brazos a los lados apretando la parte de atrás de los hombros.",
+        "Bajá con control."
+      ],
+      "errores": [
+        "Usar peso alto y hacer trampa con la espalda.",
+        "Subir con impulso."
+      ],
+      "seguridad": "Livianas y estrictas; mejora la postura.",
+      "imagen": "img/aperturas-invertidas.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "farmer-carry",
+      "nombre": "Caminata del granjero (farmer carry)",
+      "grupos": [
+        "Core",
+        "Trapecio",
+        "Antebrazo"
+      ],
+      "patron": "Acarreo",
+      "equipo": "2 mancuernas",
+      "tecnica": [
+        "De pie con una mancuerna en cada mano, hombros hacia atrás, tronco firme.",
+        "Caminá con pasos cortos y controlados durante el tiempo indicado.",
+        "Respirá normal."
+      ],
+      "errores": [
+        "Encorvarse.",
+        "Aguantar la respiración."
+      ],
+      "seguridad": "Respirá normal. Para dejar las mancuernas en el piso, flexioná las rodillas.",
+      "imagen": "img/farmer-carry.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "plancha-frontal",
+      "nombre": "Plancha frontal",
+      "grupos": [
+        "Core (anti-extensión)"
+      ],
+      "patron": "Isometría",
+      "equipo": "Peso corporal",
+      "tecnica": [
+        "Antebrazos y puntas de los pies en el piso, cuerpo en línea recta.",
+        "Apretá abdomen y glúteos sin dejar caer la cadera.",
+        "Aguantá el tiempo respirando normal."
+      ],
+      "errores": [
+        "Cadera muy alta o muy baja.",
+        "Aguantar la respiración."
+      ],
+      "seguridad": "Respirá normal. Si la espalda baja se hunde, terminá la serie.",
+      "imagen": "img/plancha-frontal.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "suitcase-carry",
+      "nombre": "Caminata maleta (suitcase carry)",
+      "grupos": [
+        "Core (oblicuos)",
+        "Antebrazo"
+      ],
+      "patron": "Acarreo (unilateral)",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "Una sola mancuerna en una mano, como una maleta.",
+        "Caminá sin inclinarte hacia el lado del peso; el tronco se mantiene vertical.",
+        "Cambiá de lado."
+      ],
+      "errores": [
+        "Inclinarse hacia el peso.",
+        "Encoger el hombro."
+      ],
+      "seguridad": "Fortalece el costado del tronco; respirá normal.",
+      "imagen": "img/suitcase-carry.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "dead-bug",
+      "nombre": "Dead bug (bicho muerto)",
+      "grupos": [
+        "Core (anti-extensión)"
+      ],
+      "patron": "Control",
+      "equipo": "Peso corporal",
+      "tecnica": [
+        "Boca arriba, brazos hacia el techo, caderas y rodillas a 90°.",
+        "Bajá el brazo y la pierna opuestos estirándolos, sin despegar la lumbar del piso.",
+        "Volvé y alterná lados."
+      ],
+      "errores": [
+        "Arquear la zona lumbar.",
+        "Ir muy rápido."
+      ],
+      "seguridad": "Mantené la espalda baja pegada al piso.",
+      "imagen": "img/dead-bug.jpg",
+      "enRutina": false
+    },
+    {
+      "id": "elevacion-talones-una-pierna",
+      "nombre": "Elevación de talones a una pierna",
+      "grupos": [
+        "Pantorrilla"
+      ],
+      "patron": "Aislamiento (unilateral)",
+      "equipo": "1 mancuerna",
+      "tecnica": [
+        "Parado en una pierna (mejor con la punta en un escalón), una mancuerna del mismo lado.",
+        "La otra mano se apoya para el equilibrio.",
+        "Subí sobre la punta, pausá arriba y bajá lento."
+      ],
+      "errores": [
+        "Rango corto.",
+        "Rebotar."
+      ],
+      "seguridad": "Mayor rango unilateral; sostené algo para el equilibrio.",
+      "imagen": "img/elevacion-talones-una-pierna.jpg",
+      "enRutina": true
+    },
+    {
+      "id": "plancha-lateral",
+      "nombre": "Plancha lateral",
+      "grupos": [
+        "Core (oblicuos)"
+      ],
+      "patron": "Isometría",
+      "equipo": "Peso corporal",
+      "tecnica": [
+        "De lado, apoyado en un antebrazo, cuerpo en línea recta.",
+        "Subí la cadera y mantené la alineación.",
+        "Aguantá el tiempo y cambiá de lado."
+      ],
+      "errores": [
+        "Dejar caer la cadera.",
+        "Rotar el tronco."
+      ],
+      "seguridad": "Cadera alta, respiración normal.",
+      "imagen": "img/plancha-lateral.jpg",
+      "enRutina": true
+    }
+  ]
+}
